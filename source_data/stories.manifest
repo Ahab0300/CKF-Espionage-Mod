@@ -1,0 +1,61 @@
+# Espionage Mod files
+#
+# I have organized the mod files so that all the data associated with
+# an item, for example, are together in a single file, to make it easier
+# to create and debug specific gear, classes, characters, and stories
+
+# Items
+#
+# Each item file contains all the associated data for the following
+# tables, as needed, as well as the locale strings:
+#
+# Item, Talent, Effect, MissionLoot, MissionAdvantage, Blueprint
+
+Items/Item_Buzzcut.json
+Items/Item_Chameleon_Cloak.json
+Items/Item_Disguise.json
+Items/Item_E-Pulse.json
+Items/Item_Lockbreaker.json
+Items/Item_Mirrorwall.json
+Items/Item_Pepper_Mist.json
+Items/Item_Rattler.json
+Items/Item_SecBuster.json
+Items/Item_Snapline.json
+Items/Item_Spoof.json
+Items/Item_Vanishing_Act.json
+#  Items/Item_Rest_In_Peace.json
+# Rest-in-Peace does not work
+# Throwing is incompatible with the Faked Vitals effect
+# if self-centered, it would require a new TargetType of ENEMY_CORPSE_SELFCENTER
+# ENEMY_CORPSE will only target a single corpse
+
+# Contact Classes
+#
+# Each contact class file contains all the associated data for the following
+# tables as needed:
+#
+# ContactType, ContactService, Tag
+
+Contacts/ContactTypes.json
+
+
+# Contacts
+#
+# Each contact type file contains all the associated data for the following
+# tables as needed
+#
+# ContactBackstory, CosmeticGroup
+
+Contacts/Contact_Ferret.json
+Contacts/Contact_Livia.json
+#  Contacts/Contact_Rayburn.json
+
+# Stories
+#
+# Each contact type file contains all the associated data for the following
+# tables as needed:
+#
+# Legwork, StoryNode, StoryMatch, Block, BlockCondition, Dialog, DialogQuip, Tag, Talent
+
+Legwork/Legwork_PGen_LegSurveillance.json
+Legwork/Legwork_PGen_LegStakeout.json

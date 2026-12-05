@@ -1,0 +1,60 @@
+{
+	"Metadata": {
+		"#": "Mirrorwall",
+		"StoryKey": "AhabEspionage_Mirrorwall",
+		"StartingId": 781000016
+	},
+	"Item": [
+		{
+			"#": "Mirrorwall, a portable mirror to block visual detection",
+			"ItemTypeId": 781000016,
+			"Class": 3,
+			"Asset": 1000,
+			"Service": 781000004,
+			"Rarity": "Epic",
+			"PowerLevel": 4,
+			"Cost": 10,
+			"TalentId": 781000016,
+			"Name": "Mirrorwall",
+			"Desc": "A portable mirror to block visual detection."
+		}
+	],
+	"Talent": [
+		{
+			"#": "Talent for Mirrorwall, derived from Refract talent (id 1206)",
+			"TalentId": 781000016,
+			"Type": 781000016,
+			"Level": 1,
+			"Cost": 1,
+			"IsActive": "Active",
+			"Range": 6,
+			"Action": "FloorToken",
+			"AP": 20,
+			"Token": 11,
+			"TokenDuration": 2,
+			"Charges": 1,
+			"TargetType": "Floor",
+			"Vfx": "Talents/YellowBuffV2",
+			"Icon": "talent_vanguard_refract",
+			"StringKey": "Job.Talents.FloorToken.RefractWall",
+			"EventSFX": "CHAR_TLNT_Debuff",
+			"GroupSFX": "DebuffType",
+			"TypeSFX": "Jammed",
+			"Name": "Mirrorwall"
+		}
+	],
+	"MissionLoot": [
+		{
+			"#": "Loot table entry for Mirrorwall",
+			"MissionLootId": 781000016,
+			"Group": 781000016,
+			"Type": 2,
+			"Key": 781000016,
+			"PowerLevel": 4,
+			"Rarity": 3,
+			"Name": "Item.Name.781000016",
+			"Desc": "LootBox.Items.Desc.SealedItem",
+			"Icon": "item_firstaid"
+		}
+	]
+}
