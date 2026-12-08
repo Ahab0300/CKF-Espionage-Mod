@@ -21,22 +21,6 @@ subscribe to it in the [Steam Workshop](https://store.steampowered.com/app/10212
 
 [Full Espionage Mod Documentation](Docs/Main.md)
 
-The **Espionage Mod** adds the following material to the base game:
-
-- 17 new Items inspired by classic heist and espionage movies
-- a new 'Spy Gear' Service to sell the Items
-- 2 new Contact Classes - 'Intelligence Officer' and 'Information Broker'
-- 2 new Contacts
-- 2 new espionage-related Proc-Gen Legwork jobs
-
-Future expansions will include:
-
-- at least 3 more Contacts
-- at least 5 new Proc-Gen job types
-- at least 2 new Leverage types
-- at least 1 espionage Storyline
-- ultimately, a new Era - the Cold War Era, spy vs. spy between Matsumoto and McKellen
-
 CC-BY-NC\
 Creator: Ahab0300\
 Copyright: 2026\

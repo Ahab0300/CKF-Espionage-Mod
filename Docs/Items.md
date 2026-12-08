@@ -1,3 +1,9 @@
+* [New Items](items.md)
+* [New Contacts and Contact Classes](contacts.md) 
+* [New Proc-Gen Legwork Jobs](legwork.md)
+* [Acknowledgements](acknowledgements.md)
+* [Roadmap](roadmap.md)
+
 # New Items
 **Espionage Mod** introduces many new items, available for sale or loot. These items Are
 inspired by classic heist and espionage movies. Most are derived from various stealth

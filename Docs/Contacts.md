@@ -1,19 +1,25 @@
+* [New Items](items.md)
+* [New Contacts and Contact Classes](contacts.md) 
+* [New Proc-Gen Legwork Jobs](legwork.md)
+* [Acknowledgements](acknowledgements.md)
+* [Roadmap](roadmap.md)
+
 # New Contacts
 **Espionage Mod** introduces 1 new Contact, with several more Contacts coming.
 
+## Livia
+Livia is an Intelligence Officer working for the United North America (UNA)
+government. She tries to keep track of the activities of the megacorporations of
+the New Boston Zone. She sees the Cyber Knight's squad as deniable asset, offering
+them jobs she doesn't want her own fingerprints on.
+
 ## Ferret
-Ferret is an Intelligence Officer working for the United North America (UNA)
-government. He tries to keep track of the activities of the megacorporations of
-the New Boston Zone. He sees the Cyber Knight's squad as deniable asset, offering
-them jobs he doesn't want his own fingerprints on.
+Ferret is an Information Broker. They are a former Intelligence Officer with a
+mysterious past. They buy and sell information.
 
 ## Other Contacts
 An Information Broker will be added in the future. Several more Intelligence Officers
 will also be added, including some involved in the **Cold War Era**.
-
-# New Contact Classes
-**Espionage Mod** introduces one new Contact Class. A second Contact Class is under
-development.
 
 ## Intelligence Officer Class
 "An Agent running intelligence-gathering operations and intelligence analysis."

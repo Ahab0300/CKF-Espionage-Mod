@@ -1,3 +1,9 @@
+* [New Items](items.md)
+* [New Contacts and Contact Classes](contacts.md) 
+* [New Proc-Gen Legwork Jobs](legwork.md)
+* [Acknowledgements](acknowledgements.md)
+* [Roadmap](roadmap.md)
+
 # New Proc-Gen Legwork Jobs
 **Espionage Mod** adds 2 new Proc-Gen Legwork jobs related to spy-work. More Proc-Gen Legwork
 jobs may be added later.

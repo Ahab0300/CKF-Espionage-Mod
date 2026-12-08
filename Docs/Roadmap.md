@@ -1,3 +1,9 @@
+* [New Items](items.md)
+* [New Contacts and Contact Classes](contacts.md) 
+* [New Proc-Gen Legwork Jobs](legwork.md)
+* [Acknowledgements](acknowledgements.md)
+* [Roadmap](roadmap.md)
+
 # Espionage Mod Roadmap
 There are several more things I intend to add to the **Espionage Mod**.
 
