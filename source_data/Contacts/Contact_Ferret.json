@@ -29,119 +29,11 @@
 			"CodeName": "Ferret"
 		}
 	],
-	"CosmeticGroup": [
+	"CosmeticExport": [
 		{
-			"GroupId": 781000201,
-			"Items": [
-				{
-					"RandomGroup": 781000201,
-					"CosmeticFieldType": 1,
-					"CosmeticValue2": 6,
-					"CosmeticValue": 6
-				},
-				{
-					"RandomGroup": 781000201,
-					"CosmeticFieldType": 103,
-					"CosmeticValue2": 80,
-					"CosmeticValue": 80
-				},
-				{
-					"RandomGroup": 781000201,
-					"CosmeticFieldType": 107,
-					"CosmeticValue2": 204000000,
-					"CosmeticValue": 204000000
-				},
-				{
-					"RandomGroup": 781000201,
-					"CosmeticFieldType": 108,
-					"CosmeticValue2": 255153153,
-					"CosmeticValue": 255153153
-				},
-				{
-					"RandomGroup": 781000201,
-					"CosmeticFieldType": 109,
-					"CosmeticValue2": 76153,
-					"CosmeticValue": 76153
-				},
-				{
-					"RandomGroup": 781000201,
-					"CosmeticFieldType": 2,
-					"CosmeticValue2": 3123,
-					"CosmeticValue": 3123
-				},
-				{
-					"RandomGroup": 781000201,
-					"CosmeticFieldType": 104,
-					"CosmeticValue2": 153111095,
-					"CosmeticValue": 153111095
-				},
-				{
-					"RandomGroup": 781000201,
-					"CosmeticFieldType": 128,
-					"CosmeticValue2": 255153153,
-					"CosmeticValue": 255153153
-				},
-				{
-					"RandomGroup": 781000201,
-					"CosmeticFieldType": 3,
-					"CosmeticValue2": 21044,
-					"CosmeticValue": 2038
-				},
-				{
-					"RandomGroup": 781000201,
-					"CosmeticFieldType": 125,
-					"CosmeticValue2": 8008008,
-					"CosmeticValue": 8008008
-				},
-				{
-					"RandomGroup": 781000201,
-					"CosmeticFieldType": 126,
-					"CosmeticValue2": 8008008,
-					"CosmeticValue": 8008008
-				},
-				{
-					"RandomGroup": 781000201,
-					"CosmeticFieldType": 26,
-					"CosmeticValue2": 20103,
-					"CosmeticValue": 20103
-				},
-				{
-					"RandomGroup": 781000201,
-					"CosmeticFieldType": 210,
-					"CosmeticValue2": 8008008,
-					"CosmeticValue": 8008008
-				},
-				{
-					"RandomGroup": 781000201,
-					"CosmeticFieldType": 20,
-					"CosmeticValue2": 5001,
-					"CosmeticValue": 5001
-				},
-				{
-					"RandomGroup": 781000201,
-					"CosmeticFieldType": 105,
-					"CosmeticValue2": 204000,
-					"CosmeticValue": 204000
-				},
-				{
-					"RandomGroup": 781000201,
-					"CosmeticFieldType": 10,
-					"CosmeticValue2": 1005,
-					"CosmeticValue": 1005
-				},
-				{
-					"RandomGroup": 781000201,
-					"CosmeticFieldType": 116,
-					"CosmeticValue2": 160160160,
-					"CosmeticValue": 160160160
-				},
-				{
-					"RandomGroup": 781000201,
-					"CosmeticFieldType": 117,
-					"CosmeticValue2": 8008008,
-					"CosmeticValue": 8008008
-				}
-			]
+			"CosmeticGroupId": 781000201,
+			"GenderID": "Male",
+			"Export": "---BEGIN CYBER KNIGHTS APPEARANCE---CNa+b2vknDU2Dyz0kn9ak1DnD37zMtz4Ha/qyKNkCpR/Q2/5+iWxklJAoa95YjYVl62nuE/E2mbapX2gvjHsnEnkpYf+neyippwM55Xzpjopas3unZTwipuDEvYnKjSLO4D1p1RwsFsKwCsEd+ycrJP8ZISr2ILiSN9OoFmAeaOfTZe+hvGWVtQbRbgDopQ6vv57IGSB7TkA7mLk5yKjRcv2dVPSecphSMe//7ansVh3rgl0HfxovSNBSq9dELvrljaRSwpZ73uQo88NVMMmUJ5dqYpDan+5OSwKhXEGtsteNz5NHB5G/gKbZlWtv4RhvOOl7TFRg4IHbH0it+0u6qwLyXkm4lXALHM4T+dzcZjacAgb2lci+vYfELFzFbv5iMiwkhmECkVjbNWH/Xemjk0pY9d/ch/FVxDWYMX6Ex+Zxqq5rZncaqHqhEydBvoosXnZBt0u+XGWhdqiNd2+3fbCwCUYEyNAJxAtFLD8IfAct0b8vhatfWYk3qUpNEWvJ2UGIEC8A2xx2QyAbXLfoMdEkQhAceN3C7QaOqsFXmB46yZ+uXinYNNwsnhmgtW3/MtwcCx0OKqfKSUMNBxSCzaz01hAGUzu0LYTMyLHXOtKRq3qdKQ/vSW+S13Yf8RUrC26cNj4TbeCCUyo2ZqOOj0GhsazdWv8jpbT0dbYzwzciTNoZ8k1LokOdq3JK1KdK077uiJlGsfjfTbQmuQfjUwEVuEbAVOSSY7ZZ4ARuVrIFySJg9I1A8iznsCklDYI49MK22o60wWaCdaX0FwJ1rZVFG1T2qoER5PmKQV1Km8rwwyQMxboKKajEy7NYc++yvUScQnfAQFQcDNZg9Y+KWvooxttRIPPn0diR52i7vZkKtekjoJhwoqgQDe8A1nNvP+DMkCRjRKCyrMRTEpkVKqbsjLUEcbBaGyATCBQ4o+X1sDEt5+0unkOacaa0ZKibtutaLfAcv7WWek8u0etzFRt4pkGMOLnFBCBYy5IsO+DwD1z11orZm6pLyWSLtl2cpWpYq/rugMcQKn7ldO16ZAVZPylFVZG43fxi/5c2USKsYC2Ty+GtQKiG3tmvDya---END CYBER KNIGHTS APPEARANCE---"
 		}
 	],
 	"Block": [
@@ -176,7 +68,7 @@
 					"Type": "AddCharacter",
 					"Actor": "NCP_AhabEspionage_Ferret",
 					"BackstoryId": -1,
-					"BackstoryHint": 781000002
+					"BackstoryHint": 781000201
 				}
 			]
 		}

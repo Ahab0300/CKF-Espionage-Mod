@@ -48,10 +48,10 @@
 			"#": "Loot table entry for SecBuster",
 			"MissionLootId": 781000015,
 			"Group": 781000015,
-			"Type": 2,
+			"Type": "Item",
 			"Key": 781000015,
 			"PowerLevel": 1,
-			"Rarity": 3,
+			"Rarity": "Epic",
 			"Name": "Item.Name.781000015",
 			"Desc": "LootBox.Items.Desc.SealedItem",
 			"Icon": "item_firstaid"

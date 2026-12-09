@@ -16,7 +16,7 @@
 			"PowerLevel": 2,
 			"Favor": 0,
 			"Trust": 22,
-			"Cosmetic": 98,
+			"Cosmetic": 781000301,
 			"Weight": 1,
 			"Trait1A": "ConTrait_Skeptical",
 			"Trait1B": "ConTrait_LowTemp",
@@ -30,6 +30,20 @@
 			"TagID": "PersonID_NCP_AhabEspionage_Livia",
 			"GivenName": "Livia",
 			"Location": "Somewhere, Downtown"
+		}
+	],
+	"CosmeticExport": [
+		{
+			"CosmeticGroupId": 781000301,
+			"GenderID": "Female",
+			"Export": "---BEGIN CYBER KNIGHTS APPEARANCE---CNa+b2vknDU2Dyz0kn9ak+wn36R60VvHcywlUD2JZMo865BKLct5/E1294RbpDMMckgYMYFDk+LeBRxh//FqZ63xk23O47CgN3JOwWdpu/rMlBh/sBEWlZCvPiUVOrFStgBvvDJwAel1uJEZE8bZxtNvI6ktskVSXwXgjBImXzbuva5BSLJdSVnSF2ZGXn6EFCbtwglZs87uvVAWkL8g60Cpy+TtNseegGisNq1W8PTHtiIVs/5Yr4JDZ5sksdAjJVsPVWvyJj85hmI+U4fCiLDtTgaUrv2mwSciIrJqE1SzpzKzGfxmy1vmI/vQtQoGwSkaw/fXXlQXxSp31eJBvfL30mAxi6vRiOai0Xrkhaw3pa3xWEAnYneXjeL3zQTKn17hvMUBLwipm7Rz6Vv/nCMiN3ocEBDQCqs59dXyzMsESXi2xKXF/CWt3nPJzF0aAi9svp2tZ7Y4iKZM9cXLFa+Euh9DVwoP8+ts1ary7ALTgeisWdMRk2dGWXhUxb4hkXvdmhL4KoTrTcewFwxskGTev2DjHUtW3rVcoFQjpdRJK0D6cddRQ+B090OeJDdoGR9M/KsIO2AREEtC3X9scD+ozx0u7ZO2sROhmSu/mfID0rd4jNOgxDYSYGYsEJr4AjScZdeR//TXW9FCRUiALtpWjDTX3t5c2qzhUZ2O4jLd5weabhWMlhJFOXVgUam/dsdfODfmDtei4u8iLXJOuFF4uk2HXsWHLGmOaSihd9MMyf3sgo+oEaEd93LJVgI1bXSawlHap0jyHyw6alcMrL6MWXf/26WUmSL6on2XxZK+1T4dPCY0RVM+Ua75Vas8---END CYBER KNIGHTS APPEARANCE---"
+		}
+	],
+	"CosmeticExport": [
+		{
+			"CosmeticGroupId": 781000301,
+			"GenderID": "Male",
+			"Export": "---BEGIN CYBER KNIGHTS APPEARANCE---CNa+b2vknDU2Dyz0kn9ak1DnD37zMtz4Ha/qyKNkCpR/Q2/5+iWxklJAoa95YjYVl62nuE/E2mbapX2gvjHsnEnkpYf+neyippwM55Xzpjopas3unZTwipuDEvYnKjSLO4D1p1RwsFsKwCsEd+ycrJP8ZISr2ILiSN9OoFmAeaOfTZe+hvGWVtQbRbgDopQ6vv57IGSB7TkA7mLk5yKjRcv2dVPSecphSMe//7ansVh3rgl0HfxovSNBSq9dELvrljaRSwpZ73uQo88NVMMmUJ5dqYpDan+5OSwKhXEGtsteNz5NHB5G/gKbZlWtv4RhvOOl7TFRg4IHbH0it+0u6qwLyXkm4lXALHM4T+dzcZjacAgb2lci+vYfELFzFbv5iMiwkhmECkVjbNWH/Xemjk0pY9d/ch/FVxDWYMX6Ex+Zxqq5rZncaqHqhEydBvoosXnZBt0u+XGWhdqiNd2+3fbCwCUYEyNAJxAtFLD8IfAct0b8vhatfWYk3qUpNEWvJ2UGIEC8A2xx2QyAbXLfoMdEkQhAceN3C7QaOqsFXmB46yZ+uXinYNNwsnhmgtW3/MtwcCx0OKqfKSUMNBxSCzaz01hAGUzu0LYTMyLHXOtKRq3qdKQ/vSW+S13Yf8RUrC26cNj4TbeCCUyo2ZqOOj0GhsazdWv8jpbT0dbYzwzciTNoZ8k1LokOdq3JK1KdK077uiJlGsfjfTbQmuQfjUwEVuEbAVOSSY7ZZ4ARuVrIFySJg9I1A8iznsCklDYI49MK22o60wWaCdaX0FwJ1rZVFG1T2qoER5PmKQV1Km8rwwyQMxboKKajEy7NYc++yvUScQnfAQFQcDNZg9Y+KWvooxttRIPPn0diR52i7vZkKtekjoJhwoqgQDe8A1nNvP+DMkCRjRKCyrMRTEpkVKqbsjLUEcbBaGyATCBQ4o+X1sDEt5+0unkOacaa0ZKibtutaLfAcv7WWek8u0etzFRt4pkGMOLnFBCBYy5IsO+DwD1z11orZm6pLyWSLtl2cpWpYq/rugMcQKn7ldO16ZAVZPylFVZG43fxi/5c2USKsYC2Ty+GtQKiG3tmvDya---END CYBER KNIGHTS APPEARANCE---"
 		}
 	],
 	"Block": [
@@ -184,114 +198,5 @@
 			"TagClass": "Hidden",
 			"TagId": "Mem_AhabEspionage_UNAAgent"
 		}
-	],
-	"CosmeticGroup": [
-		{
-			"GroupId": 781000301,
-			"Items": [
-				{
-					"Random": 781000301,
-					"FieldType": 1,
-					"Value2": 112,
-					"Value": 112
-				},
-				{
-					"Random": 781000301,
-					"FieldType": 107,
-					"Value2": 153076000,
-					"Value": 153076000
-				},
-				{
-					"Random": 781000301,
-					"FieldType": 108,
-					"Value2": 32032032,
-					"Value": 32032032
-				},
-				{
-					"Random": 781000301,
-					"FieldType": 109,
-					"Value2": 255128000,
-					"Value": 255128000
-				},
-				{
-					"Random": 781000301,
-					"FieldType": 2,
-					"Value2": 3111,
-					"Value": 3111
-				},
-				{
-					"Random": 781000301,
-					"FieldType": 104,
-					"Value2": 210153108,
-					"Value": 210153108
-				},
-				{
-					"Random": 781000301,
-					"FieldType": 128,
-					"Value2": 102051000,
-					"Value": 102051000
-				},
-				{
-					"Random": 781000301,
-					"FieldType": 3,
-					"Value2": 21003,
-					"Value": 21003
-				},
-				{
-					"Random": 781000301,
-					"FieldType": 125,
-					"Value2": 136036036,
-					"Value": 136036036
-				},
-				{
-					"Random": 781000301,
-					"FieldType": 126,
-					"Value2": 136036036,
-					"Value": 136036036
-				},
-				{
-					"Random": 781000301,
-					"FieldType": 26,
-					"Value2": 20100,
-					"Value": 20100
-				},
-				{
-					"Random": 781000301,
-					"FieldType": 210,
-					"Value2": 136036036,
-					"Value": 136036036
-				},
-				{
-					"Random": 781000301,
-					"FieldType": 27,
-					"Value2": 20207,
-					"Value": 2204
-				},
-				{
-					"Random": 781000301,
-					"FieldType": 211,
-					"Value2": 136036036,
-					"Value": 136036036
-				},
-				{
-					"Random": 781000301,
-					"FieldType": 70,
-					"Value2": 1351,
-					"Value": 1351
-				},
-				{
-					"Random": 781000301,
-					"FieldType": 10,
-					"Value2": 1023,
-					"Value": 1023
-				},
-				{
-					"Random": 781000301,
-					"FieldType": 116,
-					"Value2": 8008008,
-					"Value": 8008008
-				}
-			]
-		}
-	]	
+	]
 }

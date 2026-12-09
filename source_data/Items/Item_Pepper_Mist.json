@@ -56,7 +56,7 @@
 		{
 			"#": "Effect for Pepper Mist, derived from Buzzcut, changing the effect to visual range reduction",
 			"EffectId": 781000006,
-			"Class": 10,
+			"Class": "TalentDebuff",
 			"SightRange": -9,
 			"IconAsset": "talent_toxkit_aeroshrap",
 			"Name": "Pepper Mist"
@@ -67,10 +67,10 @@
 			"#": "Loot table entry for Pepper Mist",
 			"MissionLootId": 781000006,
 			"Group": 781000006,
-			"Type": 2,
+			"Type": "Item",
 			"Key": 781000006,
 			"PowerLevel": 1,
-			"Rarity": 1,
+			"Rarity": "Common",
 			"Name": "Item.Name.781000006",
 			"Desc": "LootBox.Items.Desc.SealedItem",
 			"Icon": "item_firstaid"

@@ -48,10 +48,10 @@
 			"#": "Loot table entry for Rattler",
 			"MissionLootId": 781000010,
 			"Group": 781000010,
-			"Type": 2,
+			"Type": "Item",
 			"Key": 781000008,
 			"PowerLevel": 1,
-			"Rarity": 1,
+			"Rarity": "Common",
 			"Name": "Item.Name.781000010",
 			"Desc": "LootBox.Items.Desc.SealedItem",
 			"Icon": "item_firstaid"

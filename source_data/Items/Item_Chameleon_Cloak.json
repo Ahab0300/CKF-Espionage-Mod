@@ -45,7 +45,7 @@
 		{
 			"#": "Effect for Chameleon Cloak, derived from Blend effect (id 1320).",
 			"EffectId": 781000003,
-			"Class": 1,
+			"Class": "TalentBuff",
 			"ClearType": "AttackOrMove",
 			"CritRateStealth": 50,
 			"SpecialCode": "InvisibleWhileNotMoving",
@@ -60,10 +60,10 @@
 			"#": "Loot table entry for Chameleon Cloak",
 			"MissionLootId": 781000003,
 			"Group": 781000003,
-			"Type": 2,
+			"Type": "Item",
 			"Key": 781000003,
 			"PowerLevel": 3,
-			"Rarity": 3,
+			"Rarity": "Epic",
 			"Name": "Item.Name.781000003",
 			"Desc": "LootBox.Items.Desc.SealedItem",
 			"Icon": "item_firstaid"

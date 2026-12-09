@@ -45,7 +45,7 @@
 		{
 			"#": "Effect for Vanishing Act, derived from Fleeting effect (id 11006).",
 			"EffectId": 781000017,
-			"Class": 1,
+			"Class": "TalentBuff",
 			"HealType": "CharacterAlarmLevel",
 			"Heals": 1,
 			"StealthAccuracy": 10,
@@ -58,10 +58,10 @@
 			"#": "Loot table entry for Vanishing Act",
 			"MissionLootId": 781000017,
 			"Group": 781000017,
-			"Type": 2,
+			"Type": "Item",
 			"Key": 781000017,
 			"PowerLevel": 5,
-			"Rarity": 4,
+			"Rarity": "Legendary",
 			"Name": "Item.Name.781000017",
 			"Desc": "LootBox.Items.Desc.SealedItem",
 			"Icon": "item_firstaid"

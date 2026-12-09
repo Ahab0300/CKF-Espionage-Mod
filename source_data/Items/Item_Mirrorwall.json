@@ -48,10 +48,10 @@
 			"#": "Loot table entry for Mirrorwall",
 			"MissionLootId": 781000016,
 			"Group": 781000016,
-			"Type": 2,
+			"Type": "Item",
 			"Key": 781000016,
 			"PowerLevel": 4,
-			"Rarity": 3,
+			"Rarity": "Epic",
 			"Name": "Item.Name.781000016",
 			"Desc": "LootBox.Items.Desc.SealedItem",
 			"Icon": "item_firstaid"
