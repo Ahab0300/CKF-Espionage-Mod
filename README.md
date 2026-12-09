@@ -19,7 +19,7 @@ espionage-related activities. The goal is not to change the `CKF` gameplay but t
 with content oriented toward stealth and intelligence operations. To load the **Espionage Mod**,
 subscribe to it in the [Steam Workshop](https://store.steampowered.com/app/1021210/Cyber_Knights_Flashpoint/).
 
-[Full Espionage Mod Documentation](Docs/Main.md)
+[Full Espionage Mod Documentation](Docs/index.md)
 
 CC-BY-NC\
 Creator: Ahab0300\
