@@ -30,6 +30,7 @@
     ],
     "StoryNode": [
         {
+            "#": "Standard StoryNodes for starting, delaying, cleanup, and the legwork itself",
             "GroupId": "SN_AhabEspionage_LegSurveillance",
             "Items": [
                 {
@@ -67,6 +68,7 @@
     ],
     "StoryMatch": [
         {
+            "#": "Several different kinds of Contacts can offer this legwork; a State variable S_AhabEspionage_LegSurveillance_Type identifies which type; this can be used to change the dialog, among other things",
             "GroupId": "Match_AhabEspionage_LegSurveillance",
             "Items": [
                 {
@@ -119,6 +121,7 @@
     ],
     "Block": [
         {
+            "#": "This is the Block that the Casting Director sees; if the corresponding StoryMatch finds valid matches, it is included in the pool for Proc Gen Legwork events",
             "GroupId": "B_AhabEspionage_LegSurveillance",
             "Items": [
                 {
@@ -133,6 +136,7 @@
             ]
         },
         {
+            "#": "This block and the corresponding StoryNode specified in StoryNodeId puts the event on the Timeline; the resulting Dialog has a few Choices for more information, delaying, or accepting, fairly standard format for Legwork",
             "GroupId": "B_AhabEspionage_LegSurveillance_Start",
             "Items": [
                 {
@@ -224,6 +228,7 @@
             ]
         },
         {
+            "#": "Results of a win",
             "GroupId": "B_AhabEspionage_LegSurveillance_Win",
             "Items": [
                 {
@@ -233,6 +238,7 @@
             ]
         },
         {
+            "#": "Results of a loss",
             "GroupId": "B_AhabEspionage_LegSurveillance_Loss",
             "Items": [
                 {
@@ -243,6 +249,7 @@
             ]
         },
         {
+            "#": "Cleanup of tempooorary States and Ids",
             "GroupId": "B_AhabEspionage_LegSurveillance_Cleanup",
             "Items": [
                 {
@@ -290,6 +297,7 @@
     ],
     "Dialog": [
         {
+            "#": "Note that this Dialog chain includes several blocks with Prestate conditions; this allows branches of Dialog based on the S_AhabEspionage_LegStakeout_Type state, i.e. the type of Contact offering the job",
             "GroupId": "D_AhabEspionage_LegSurveillance_Intro",
             "Items": [
                 {
@@ -581,10 +589,12 @@
     ],
     "Tag": [
         {
+            "#": "A memory tag for the Contact offering the Legwork",
             "TagClass": "Hidden",
             "TagId": "Mem_AhabEspionage_LegSurveillance"
         },
         {
+            "#": "A memory tag for the merc who does the Legwork",
             "TagClass": "Hidden",
             "TagId": "LegMem_AhabEspionage_LegSurveillance"
         }

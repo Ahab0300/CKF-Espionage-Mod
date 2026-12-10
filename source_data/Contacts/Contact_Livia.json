@@ -34,20 +34,15 @@
 	],
 	"CosmeticExport": [
 		{
+			"#": "Custom appearance",
 			"CosmeticGroupId": 781000301,
 			"GenderID": "Female",
 			"Export": "---BEGIN CYBER KNIGHTS APPEARANCE---CNa+b2vknDU2Dyz0kn9ak+wn36R60VvHcywlUD2JZMo865BKLct5/E1294RbpDMMckgYMYFDk+LeBRxh//FqZ63xk23O47CgN3JOwWdpu/rMlBh/sBEWlZCvPiUVOrFStgBvvDJwAel1uJEZE8bZxtNvI6ktskVSXwXgjBImXzbuva5BSLJdSVnSF2ZGXn6EFCbtwglZs87uvVAWkL8g60Cpy+TtNseegGisNq1W8PTHtiIVs/5Yr4JDZ5sksdAjJVsPVWvyJj85hmI+U4fCiLDtTgaUrv2mwSciIrJqE1SzpzKzGfxmy1vmI/vQtQoGwSkaw/fXXlQXxSp31eJBvfL30mAxi6vRiOai0Xrkhaw3pa3xWEAnYneXjeL3zQTKn17hvMUBLwipm7Rz6Vv/nCMiN3ocEBDQCqs59dXyzMsESXi2xKXF/CWt3nPJzF0aAi9svp2tZ7Y4iKZM9cXLFa+Euh9DVwoP8+ts1ary7ALTgeisWdMRk2dGWXhUxb4hkXvdmhL4KoTrTcewFwxskGTev2DjHUtW3rVcoFQjpdRJK0D6cddRQ+B090OeJDdoGR9M/KsIO2AREEtC3X9scD+ozx0u7ZO2sROhmSu/mfID0rd4jNOgxDYSYGYsEJr4AjScZdeR//TXW9FCRUiALtpWjDTX3t5c2qzhUZ2O4jLd5weabhWMlhJFOXVgUam/dsdfODfmDtei4u8iLXJOuFF4uk2HXsWHLGmOaSihd9MMyf3sgo+oEaEd93LJVgI1bXSawlHap0jyHyw6alcMrL6MWXf/26WUmSL6on2XxZK+1T4dPCY0RVM+Ua75Vas8---END CYBER KNIGHTS APPEARANCE---"
 		}
 	],
-	"CosmeticExport": [
-		{
-			"CosmeticGroupId": 781000301,
-			"GenderID": "Male",
-			"Export": "---BEGIN CYBER KNIGHTS APPEARANCE---CNa+b2vknDU2Dyz0kn9ak1DnD37zMtz4Ha/qyKNkCpR/Q2/5+iWxklJAoa95YjYVl62nuE/E2mbapX2gvjHsnEnkpYf+neyippwM55Xzpjopas3unZTwipuDEvYnKjSLO4D1p1RwsFsKwCsEd+ycrJP8ZISr2ILiSN9OoFmAeaOfTZe+hvGWVtQbRbgDopQ6vv57IGSB7TkA7mLk5yKjRcv2dVPSecphSMe//7ansVh3rgl0HfxovSNBSq9dELvrljaRSwpZ73uQo88NVMMmUJ5dqYpDan+5OSwKhXEGtsteNz5NHB5G/gKbZlWtv4RhvOOl7TFRg4IHbH0it+0u6qwLyXkm4lXALHM4T+dzcZjacAgb2lci+vYfELFzFbv5iMiwkhmECkVjbNWH/Xemjk0pY9d/ch/FVxDWYMX6Ex+Zxqq5rZncaqHqhEydBvoosXnZBt0u+XGWhdqiNd2+3fbCwCUYEyNAJxAtFLD8IfAct0b8vhatfWYk3qUpNEWvJ2UGIEC8A2xx2QyAbXLfoMdEkQhAceN3C7QaOqsFXmB46yZ+uXinYNNwsnhmgtW3/MtwcCx0OKqfKSUMNBxSCzaz01hAGUzu0LYTMyLHXOtKRq3qdKQ/vSW+S13Yf8RUrC26cNj4TbeCCUyo2ZqOOj0GhsazdWv8jpbT0dbYzwzciTNoZ8k1LokOdq3JK1KdK077uiJlGsfjfTbQmuQfjUwEVuEbAVOSSY7ZZ4ARuVrIFySJg9I1A8iznsCklDYI49MK22o60wWaCdaX0FwJ1rZVFG1T2qoER5PmKQV1Km8rwwyQMxboKKajEy7NYc++yvUScQnfAQFQcDNZg9Y+KWvooxttRIPPn0diR52i7vZkKtekjoJhwoqgQDe8A1nNvP+DMkCRjRKCyrMRTEpkVKqbsjLUEcbBaGyATCBQ4o+X1sDEt5+0unkOacaa0ZKibtutaLfAcv7WWek8u0etzFRt4pkGMOLnFBCBYy5IsO+DwD1z11orZm6pLyWSLtl2cpWpYq/rugMcQKn7ldO16ZAVZPylFVZG43fxi/5c2USKsYC2Ty+GtQKiG3tmvDya---END CYBER KNIGHTS APPEARANCE---"
-		}
-	],
 	"Block": [
 		{
+			"#": "Contact with the UNA agent is established through someone involved in Entertainment such as a Night Club Owner",
 			"GroupId": "B_AhabEspionage_UNAAgent",
 			"Items": [
 				{
@@ -63,6 +58,7 @@
 			]
 		},
 		{
+			"#": "The contact refers to a nonspecific bar which could be anywhere, one they own, work at, or patronize",
 			"GroupId": "B_AhabEspionage_UNAAgent_Start",
 			"Items": [
 				{
@@ -90,6 +86,7 @@
 	],
 	"StoryNode": [
 		{
+			"#": "The StoryNode and the first Block above put the introduction event on the Timeline",
 			"GroupId": "SN_AhabEspionage_UNAAgent",
 			"Items": [
 				{
@@ -106,6 +103,7 @@
 			"GroupId": "Match_AhabEspionage_UNAAgent",
 			"Items": [
 				{
+					"#": "This matcheson a Meta Entertainment tag, which includes anyone working in Entertainment; note that this can include the Casino Owner which is part of this mod; curiously, it also includes Bulldrake",
 					"Status": 1,
 					"TagReq1": "NPC_Meta_Entertainment",
 					"TagMatch": "Mem_AhabEspionage_UNAAgent_Intro",
@@ -127,6 +125,7 @@
 	],
 	"BlockCondition": [
 		{
+			"#": "I'm not sure if this BlockCondition is necessary with the CreateOrFind in the StoryMatch",
 			"GroupId": "Post_AhabEspionage_UNAAgent",
 			"Items": [
 				{
@@ -138,6 +137,7 @@
 			]
 		},
 		{
+			"#": "We need to clean up some Temp Ids created during the introduction",
 			"GroupId": "Post_AhabEspionage_UNAAgent_Cleanup",
 			"Items": [
 				{
@@ -159,42 +159,137 @@
 		{
 			"GroupId": "D_AhabEspionage_UNAAgent_Start",
 			"Items": [
-				{"Actor": "NCT_AhabEspionage_UNAAgent_Intro", "Target": "NCT_AhabEspionage_UNAAgent", "Side": "R", "Text": "I've noticed {4} visiting the bar for weeks now."},
-				{"Actor": "PCP_Face", "Target": "NCT_AhabEspionage_UNAAgent", "Text": "Is {3} becoming a problem for you?"},
-				{"Actor": "NCT_AhabEspionage_UNAAgent_Intro", "Target": "NCT_AhabEspionage_UNAAgent", "Side": "R", "Text": "No, {3} has been behaving extremely well. Socializing, not drinking to excess, casually making friends."},
-				{"Actor": "NCT_AhabEspionage_UNAAgent_Intro", "Target": "NCT_AhabEspionage_UNAAgent", "Side": "R", "Text": "What drew my attention is how {3} quietly sought out rumors and stories from the other patrons."},
-				{"Actor": "NCT_AhabEspionage_UNAAgent_Intro", "Target": "NCT_AhabEspionage_UNAAgent", "Side": "R", "Text": "Last night {3} finally approached me, asking about a <style=DialogTerm>Cyber Knight</style>. I think you will want to talk to {1}."},
-				{"Actor": "PCP_Knight", "Target": "NCT_AhabEspionage_UNAAgent", "Text": "Interesting. Go ahead and connect us with {4}."},
-				{"Actor": "NCT_AhabEspionage_UNAAgent", "Side": "R", "Text": "Finally I get to meet you. I've been tracking rumors of a <style=DialogTerm>Cyber Knight</style> across the city."},
-				{"Actor": "NCT_AhabEspionage_UNAAgent", "Side": "R", "Text": "I've done a lot of research about you and your team."},
-				{"Actor": "NCT_AhabEspionage_UNAAgent", "Side": "R", "Text": "I think you and I can do some business together."},
-				{"Actor": "PCP_Knight", "Text": "We're always interested in business. Just what is your business?"},
-				{"Actor": "NCT_AhabEspionage_UNAAgent", "Side": "R", "Text": "I work for the United North American government. Intelligence division."},
-				{"Actor": "PCP_Face", "Text": "A UNA spy?"},
-				{"Actor": "NCT_AhabEspionage_UNAAgent", "Side": "R", "Text": "As you say. Our job is to keep a close eye on the megacorporations."},
-				{"Actor": "NCT_AhabEspionage_UNAAgent", "Side": "R", "Text": "They are constantly pushing the limits of the New Boston Zone Charter."},
-				{"Actor": "NCT_AhabEspionage_UNAAgent", "Side": "R", "Text": "They seek advantage over each other in legal and less legal ways. We're lucky they don't break into open warfare more often than they do."},
-				{"Actor": "NCT_AhabEspionage_UNAAgent", "Side": "R", "Text": "They try to keep the UNA out of their business, and keep us as weak as possible."},
-				{"Actor": "NCT_AhabEspionage_UNAAgent", "Side": "R", "Text": "We have a lot of difficulty getting accurate intelligence on what is going on, and our budget is always in danger."},
-				{"Actor": "NCT_AhabEspionage_UNAAgent", "Side": "R", "Text": "Occasionally, I find I could use an outside party for clandestine missions. A <style=DialogTerm>Cyber Knight</style> would be a good asset for such jobs."},
-				{"Actor": "PCP_Knight", "Text": "You want deniability. They won't know it was you behind the job."},
-				{"Actor": "NCT_AhabEspionage_UNAAgent", "Side": "R", "Text": "We understand each other."},
-				{"Actor": "NCT_AhabEspionage_UNAAgent", "Side": "R", "Text": "In addition to the occasional job, I can offer certain tools which can help in your stealthy operations."},
-				{"Actor": "PCP_Knight", "Text": "This sounds interesting. Let us know if you have a job to offer."},
-				{"Actor": "NAR_", "Target": "NCT_AhabEspionage_UNAAgent", "Text": "We can find {1} in our Contact list to check out what additional services and offerings {3} may be able to provide."}
+				{
+					"Actor": "NCT_AhabEspionage_UNAAgent_Intro",
+					"Target": "NCT_AhabEspionage_UNAAgent",
+					"Side": "R",
+					"Text": "I've noticed {4} visiting the bar for weeks now."
+				},
+				{
+					"Actor": "PCP_Face",
+					"Target": "NCT_AhabEspionage_UNAAgent",
+					"Text": "Is {3} becoming a problem for you?"
+				},
+				{
+					"Actor": "NCT_AhabEspionage_UNAAgent_Intro",
+					"Target": "NCT_AhabEspionage_UNAAgent",
+					"Side": "R",
+					"Text": "No, {3} has been behaving extremely well. Socializing, not drinking to excess, casually making friends."
+				},
+				{
+					"Actor": "NCT_AhabEspionage_UNAAgent_Intro",
+					"Target": "NCT_AhabEspionage_UNAAgent",
+					"Side": "R",
+					"Text": "What drew my attention is how {3} quietly sought out rumors and stories from the other patrons."
+				},
+				{
+					"Actor": "NCT_AhabEspionage_UNAAgent_Intro",
+					"Target": "NCT_AhabEspionage_UNAAgent",
+					"Side": "R",
+					"Text": "Last night {3} finally approached me, asking about a <style=DialogTerm>Cyber Knight</style>. I think you will want to talk to {1}."
+				},
+				{
+					"Actor": "PCP_Knight",
+					"Target": "NCT_AhabEspionage_UNAAgent",
+					"Text": "Interesting. Go ahead and connect us with {4}."
+				},
+				{
+					"Actor": "NCT_AhabEspionage_UNAAgent",
+					"Side": "R",
+					"Text": "Finally I get to meet you. I've been tracking rumors of a <style=DialogTerm>Cyber Knight</style> across the city."
+				},
+				{
+					"Actor": "NCT_AhabEspionage_UNAAgent",
+					"Side": "R",
+					"Text": "I've done a lot of research about you and your team."
+				},
+				{
+					"Actor": "NCT_AhabEspionage_UNAAgent",
+					"Side": "R",
+					"Text": "I think you and I can do some business together."
+				},
+				{
+					"Actor": "PCP_Knight",
+					"Text": "We're always interested in business. Just what is your business?"
+				},
+				{
+					"Actor": "NCT_AhabEspionage_UNAAgent",
+					"Side": "R",
+					"Text": "I work for the United North American government. Intelligence division."
+				},
+				{
+					"Actor": "PCP_Face",
+					"Text": "A UNA spy?"
+				},
+				{
+					"Actor": "NCT_AhabEspionage_UNAAgent",
+					"Side": "R",
+					"Text": "As you say. Our job is to keep a close eye on the megacorporations."
+				},
+				{
+					"Actor": "NCT_AhabEspionage_UNAAgent",
+					"Side": "R",
+					"Text": "They are constantly pushing the limits of the New Boston Zone Charter."
+				},
+				{
+					"Actor": "NCT_AhabEspionage_UNAAgent",
+					"Side": "R",
+					"Text": "They seek advantage over each other in legal and less legal ways. We're lucky they don't break into open warfare more often than they do."
+				},
+				{
+					"Actor": "NCT_AhabEspionage_UNAAgent",
+					"Side": "R",
+					"Text": "They try to keep the UNA out of their business, and keep us as weak as possible."
+				},
+				{
+					"Actor": "NCT_AhabEspionage_UNAAgent",
+					"Side": "R",
+					"Text": "We have a lot of difficulty getting accurate intelligence on what is going on, and our budget is always in danger."
+				},
+				{
+					"Actor": "NCT_AhabEspionage_UNAAgent",
+					"Side": "R",
+					"Text": "Occasionally, I find I could use an outside party for clandestine missions. A <style=DialogTerm>Cyber Knight</style> would be a good asset for such jobs."
+				},
+				{
+					"Actor": "PCP_Knight",
+					"Text": "You want deniability. They won't know it was you behind the job."
+				},
+				{
+					"Actor": "NCT_AhabEspionage_UNAAgent",
+					"Side": "R",
+					"Text": "We understand each other."
+				},
+				{
+					"Actor": "NCT_AhabEspionage_UNAAgent",
+					"Side": "R",
+					"Text": "In addition to the occasional job, I can offer certain tools which can help in your stealthy operations."
+				},
+				{
+					"Actor": "PCP_Knight",
+					"Text": "This sounds interesting. Let us know if you have a job to offer."
+				},
+				{
+					"Actor": "NAR_",
+					"Target": "NCT_AhabEspionage_UNAAgent",
+					"Text": "We can find {1} in our Contact list to check out what additional services and offerings {3} may be able to provide."
+				}
 			]
 		}
 	],
 	"Tag": [
 		{
+			"#": "Personal tag for the agent", 
 			"TagClass": "PersonalID",
 			"TagId": "PersonID_NCP_AhabEspionage_Livia"
 		},
 		{
+			"#": "Memory tag for the Contact who introduces the agent",
 			"TagClass": "Hidden",
 			"TagId": "Mem_AhabEspionage_UNAAgent_Intro"
 		},
 		{
+			"#": "Memory tag for the agent",
 			"TagClass": "Hidden",
 			"TagId": "Mem_AhabEspionage_UNAAgent"
 		}
