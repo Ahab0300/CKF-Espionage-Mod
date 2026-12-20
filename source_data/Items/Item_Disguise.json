@@ -10,10 +10,10 @@
 			"ItemTypeId": 781000013,
 			"Class": 3,
 			"Asset": 1000,
-			"Service": 781000003,
+			"Service": 781000004,
 			"Rarity": "Rare",
-			"PowerLevel": 3,
-			"Cost": 10,
+			"PowerLevel": 4,
+			"Cost": 15,
 			"Talent": 781000013,
 			"Name": "Holo Disguise",
 			"Desc": "A holographic disguise of a legitimate guard to fool visual detection."

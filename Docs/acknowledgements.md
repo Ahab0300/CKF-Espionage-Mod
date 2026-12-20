@@ -12,7 +12,9 @@ me develop the mod concepts.
 - Alphafox
 - Bumc
 - davefghi
+- dstrelek
 - Earthseaknight
+- eharper256
 - Sjovargen
 - Soppyamoeba8402
 - TechCaptain
