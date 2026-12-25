@@ -79,6 +79,7 @@
 			"Items": [
 				{
 					"PostConditionGroup": "Post_AhabEspionage_UNAAgent_Cleanup",
+					"PostState1": "DEL_TEMP_AhabEspionage_UNAAgent",
 					"EventType": "Event"
 				}
 			]
